@@ -1,0 +1,107 @@
+:root {
+  --sk-green: #0a7d3d;
+  --sk-green-dark: #075c2c;
+  --sk-warning: #ffb300;
+  --sk-dark: #1c1c1c;
+}
+
+body {
+  background-color: #f7f8fa;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #222;
+}
+
+.navbar {
+  background-color: var(--sk-green);
+}
+
+.navbar-brand { font-size: 1.4rem; }
+
+.btn-warning {
+  color: #1c1c1c;
+  font-weight: 600;
+}
+
+.btn-primary, .bg-brand {
+  background-color: var(--sk-green) !important;
+  border-color: var(--sk-green) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--sk-green-dark) !important;
+  border-color: var(--sk-green-dark) !important;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--sk-green) 0%, var(--sk-green-dark) 100%);
+  color: #fff;
+  border-radius: 12px;
+  padding: 3rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.product-card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  height: 180px;
+  object-fit: cover;
+  background: #eef1f4;
+}
+
+.price-tag {
+  color: var(--sk-green);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.badge-stock-low {
+  background-color: #d9534f;
+}
+
+.dashboard-stat {
+  border-radius: 10px;
+  padding: 1.25rem;
+  color: #fff;
+}
+
+.stat-green { background-color: var(--sk-green); }
+.stat-blue { background-color: #2563eb; }
+.stat-orange { background-color: #ea580c; }
+.stat-purple { background-color: #7c3aed; }
+
+footer {
+  background-color: #fff;
+  border-top: 1px solid #eaeaea;
+}
+
+.sidebar-admin {
+  min-height: calc(100vh - 56px);
+  background-color: var(--sk-dark);
+}
+
+.sidebar-admin a {
+  color: #d1d5db;
+  display: block;
+  padding: 0.65rem 1rem;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.sidebar-admin a:hover, .sidebar-admin a.active {
+  background-color: var(--sk-green);
+  color: #fff;
+}
+
+.order-status-badge { text-transform: capitalize; }
