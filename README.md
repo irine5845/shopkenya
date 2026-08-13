@@ -2,6 +2,9 @@
 
 A PHP + MySQL e-commerce platform built for Kenyan SMEs, with M-Pesa (Safaricom Daraja API) payment integration, inventory management, order tracking, and an admin dashboard.
 
+<img width="1346" height="594" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/5419192f-2bab-48f9-ab87-a784a899032e" />
+
+
 This implements the system described in the project proposal: customer registration/login, product catalog with search & category filters, shopping cart, checkout with saved delivery addresses and coupons, M-Pesa STK Push payments, order tracking, product reviews, and a full admin back office (products, categories, inventory, orders, payments, customers, coupons, sales reports).
 
 ## Tech Stack
